@@ -1,0 +1,8 @@
+flask
+flask-sqlalchemy
+pymysql
+cryptography
+redis
+python-dotenv
+numpy==1.26.4
+pandas==2.1.4 #gia to fujitsu, use latest versions
