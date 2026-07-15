@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 PREREQUISITES:
 1. Docker Desktop
 2. Git (optional, download zip instead)
@@ -56,3 +57,6 @@ Tasks pou den eginan:
 - Αυτόματο cron script που καθαρίζει το `decommission_queue` κάθε βράδυ
   μέσα σε ξεχωριστό container (βλ. παρακάτω) 
   #cron as part of a docker image
+=======
+# Mellon-Bootcamp-final-assignment
+>>>>>>> 5ba467ffa3835d4918c26eaf10c5c42b14addbae
